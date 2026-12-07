@@ -1,9 +1,9 @@
 {
-  "compra": 1074.22,
-  "venta": 1085.76,
-  "promedio": 1079.99,
-  "tasa_principal": 1085.76,
-  "lastUpdated": "2026-12-07T07:00:25Z",
-  "lastUpdatedVE": "2026-12-07 03:00:25",
+  "compra": 1073.55,
+  "venta": 1085.59,
+  "promedio": 1079.57,
+  "tasa_principal": 1085.59,
+  "lastUpdated": "2026-12-07T08:00:19Z",
+  "lastUpdatedVE": "2026-12-07 04:00:19",
   "fuente": "Binance P2P (VWAP 50 anuncios verificados)"
 }
